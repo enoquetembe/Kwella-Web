@@ -171,11 +171,22 @@
 }
 
     .ws-text-section h1 {
-        font-size: clamp(2rem, 5vw, 3.5rem);
+        font-size: 2rem;
         font-weight: bold;
-        color: #ff0033;
+        width: 500px;
+       
         text-transform: uppercase;
-        margin-left: 25px;
+
+        color: #0c0049;
+        font-style: italic;
+        /* margin-left: 25px; */
+    }
+
+    .ws-time-section h4 {
+        margin-top: 10px;
+        font-size: 1.8rem; 
+         font-style: italic;
+         color: '#0c0049'
     }
 
     .ws-text-section h3 {
@@ -1069,5 +1080,14 @@
 
     .ws-dropdown-toggle {
         pointer-events: auto;
+    }
+
+
+
+
+
+
+    .ul-description ul li {
+
     }
 }
